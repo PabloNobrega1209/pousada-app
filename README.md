@@ -1,1 +1,2 @@
-Projeto exemplo para disciplina ISW-032 - Integra‡Æo e Entrega Cont¡nua. 
+# Pousada-App
+Projeto exemplo para disciplina ISW-032 - Integracao e Entrega continua.
